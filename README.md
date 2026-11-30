@@ -4,6 +4,8 @@ A marketing website for an enterprise cloud and IT infrastructure company. The w
 
 **Live site:** https://shiva-prakash-vm.github.io/jit-global/
 
+![Secure Your Infrastructure. Scale in the AI Era.](Secure%20Infrastructure%2C%20Scale%20Innovation.png)
+
 ## The brief
 
 JIT Global needed a digital presence that could explain a broad technology offer without sounding like a product manual. The audience is enterprise teams looking for one partner across cloud, security, and day-to-day operations.
