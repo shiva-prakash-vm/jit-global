@@ -1,71 +1,52 @@
 # JIT Global
 
-Marketing website for JIT Global, an enterprise cloud and IT infrastructure consultancy. The pages cover cloud migration, infrastructure management, cybersecurity, data, application development, and DevOps, plus industry pages, success stories, a blog, and a contact form.
+A marketing website for an enterprise cloud and IT infrastructure company. The work turns cloud migration, security, data, and operations into a clear story a buyer can follow, from the first headline to the request for an assessment.
 
-## Live site
+**Live site:** https://shiva-prakash-vm.github.io/jit-global/
 
-**https://shiva-prakash-vm.github.io/jit-global/**
+## The brief
+
+JIT Global needed a digital presence that could explain a broad technology offer without sounding like a product manual. The audience is enterprise teams looking for one partner across cloud, security, and day-to-day operations.
+
+The site had to do three things:
+
+- Say what the company does in plain language.
+- Show where that work applies, by service and by industry.
+- Give a visitor a simple next step.
+
+## What I made
+
+I designed and built the marketing website: the positioning, the page narrative, and the experience around it.
+
+The homepage leads with a single idea. Secure the infrastructure, and scale from there. Under that, the offer is grouped into six services: cloud migration and modernization, infrastructure management, cybersecurity and compliance, data engineering and analytics, application development, and DevOps.
+
+The rest of the page is built for a buyer who scans. A six-step way of working, industries from banking to SaaS, reasons to choose one partner, customer stories, a technology section, an FAQ, and a free-assessment close.
 
 ## Pages
 
-| Page | File | What it is |
-|---|---|---|
-| Home | [index.html](index.html) | Homepage: services, process, industries, proof points, tech stack, FAQ, and the assessment form. |
-| Cloud migration | [cloud-migration-modernization.html](cloud-migration-modernization.html) | Service page for migration and modernization. |
-| AWS | [aws.html](aws.html) | AWS solutions page. |
-| Healthcare | [healthcare-life-sciences.html](healthcare-life-sciences.html) | Healthcare and life sciences page. |
-| Success stories | [success-stories.html](success-stories.html) | Customer-story page. |
-| About | [about.html](about.html) | About page linked from the navigation. |
-| About (alternate) | [aboutus.html](aboutus.html) | Second About page kept in the repository. The navigation uses `about.html`. |
-| Blog | [blog.html](blog.html) | Article index. |
-| Article | [articles/cloud-infrastructure-ai-era.html](articles/cloud-infrastructure-ai-era.html) | Blog article on secure, scalable cloud infrastructure. |
-| Contact | [contact.html](contact.html) | Contact page. |
+| Page | Role in the story |
+|---|---|
+| [Home](https://shiva-prakash-vm.github.io/jit-global/) | Positioning, services, process, industries, proof, and the assessment offer. |
+| [Cloud migration](https://shiva-prakash-vm.github.io/jit-global/cloud-migration-modernization.html) | A service story for moving and modernizing workloads. |
+| [AWS](https://shiva-prakash-vm.github.io/jit-global/aws.html) | How the AWS practice is explained to an enterprise buyer. |
+| [Healthcare](https://shiva-prakash-vm.github.io/jit-global/healthcare-life-sciences.html) | An industry page for healthcare and life sciences. |
+| [Success stories](https://shiva-prakash-vm.github.io/jit-global/success-stories.html) | Proof, told as customer outcomes rather than a feature list. |
+| [About](https://shiva-prakash-vm.github.io/jit-global/about.html) | Who the company is and how it works with clients. |
+| [Blog](https://shiva-prakash-vm.github.io/jit-global/blog.html) | Thought leadership on cloud, security, and enterprise technology. |
+| [Contact](https://shiva-prakash-vm.github.io/jit-global/contact.html) | A direct route to a conversation. |
 
-Published contact details on the site:
+## How the message is structured
 
-- sales@jitglobal.net
-- +91 78100 99942
+Each page follows the same path.
 
-## How the site is built
+1. A headline a non-specialist can repeat.
+2. The business problem behind the service.
+3. What the work covers, in short groups rather than a long specification.
+4. Proof or context: industries, stories, or a defined way of working.
+5. One next step.
 
-This is a static site. There is no build step and no package install.
+The visual system stays quiet. Navy, white, and a single blue accent. Type does the hierarchy. Motion is limited to the moments that help a section land, such as the proof-point counts on the homepage.
 
-- `index.html` is a single-file homepage. Local images are inlined as data URIs, so that file is about 4.7 MB. A comment at the top records it as generated on 24 August 2026.
-- The other pages share `chrome/chrome.css` and `chrome/chrome.js`. `chrome/nav.html` and `chrome/footer.html` are the navigation and footer sources. The script handles the year, scroll state, mobile menu, and mega-menus.
-- Styling uses the Tailwind CDN (`https://cdn.tailwindcss.com`) plus Google Fonts (Inter, Space Grotesk, Roboto Mono). Opening a page without a network connection leaves it unstyled.
-- Links are relative (`success-stories.html`, `chrome/chrome.css`). Keep them relative. This is a project site, so it is served from `/jit-global/`, not from the domain root. A link that starts with `/` will miss the project folder.
-- Homepage figures (10+ years, 100+ migrations, 50+ customers, 99.99% availability) start at `0` and count up when that section scrolls into view.
+## Why this belongs in the portfolio
 
-## Publish
-
-1. Commit the change on `main`.
-2. Push to `origin`.
-3. GitHub Actions runs the Pages workflow `pages-build-deployment`. Pages is configured as a legacy build from branch `main`, path `/`.
-4. Check the result at https://shiva-prakash-vm.github.io/jit-global/.
-
-The repository homepage field on GitHub points at that same URL.
-
-Files whose names start with `_` are local deploy notes (`_deploy_status.txt`, `_agent_push_deploy.js`, and similar). GitHub Pages uses Jekyll for this repository, and Jekyll does not publish underscore-prefixed files. They are not part of the live site.
-
-## Repository layout
-
-```
-index.html
-about.html
-aboutus.html
-aws.html
-blog.html
-contact.html
-cloud-migration-modernization.html
-healthcare-life-sciences.html
-success-stories.html
-articles/
-  cloud-infrastructure-ai-era.html
-chrome/
-  chrome.css
-  chrome.js
-  nav.html
-  footer.html
-```
-
-Root images such as `logo.png`, `hero-bg.jpg`, and the `svc-*.jpg` / `process-*.jpg` files are the source pictures. The homepage inlines them. The inner pages reference the files directly.
+This is the kind of marketing work that sits past the content calendar. The task was to take a complex technology offer and turn it into a site a buyer can understand, trust, and act on.
